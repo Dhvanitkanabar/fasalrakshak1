@@ -46,7 +46,7 @@ export const saveCustomApiUrl = async (url) => {
 export const resetApiUrlToDefault = async () => {
   try {
     await SecureStore.deleteItemAsync('fasal_custom_api_url');
-    const defaultUrl = 'https://mean-sensitivity-mph-analyses.trycloudflare.com';
+    const defaultUrl = 'https://hundred-russia-delayed-affiliated.trycloudflare.com';
     return setApiBaseUrl(defaultUrl);
   } catch (e) {
     console.warn('Failed to reset API URL:', e);
